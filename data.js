@@ -1525,34 +1525,22 @@ const SITE_DATA = {
           { date: "2026-11-17", type: "homework", label: "" },
           { date: "2026-11-18", type: "lesson", label: "2.6 — Complex Zeros" },
           { date: "2026-11-19", type: "homework", label: "" },
-          { date: "2026-11-20", type: "lesson", label: "2.7 — Connecting Zeros Across Multiple Representations" },
-          { date: "2026-11-30", type: "homework", label: "" },
-          { date: "2026-12-01", type: "lesson", label: "2.8 — Intro to Rational Functions" },
-          { date: "2026-12-02", type: "homework", label: "" },
-          { date: "2026-12-03", type: "lesson", label: "2.9 — Graphing Rational Functions" },
-          { date: "2026-12-07", type: "review", label: "Unit 2" },
-          { date: "2026-12-08", type: "test", label: "Unit 2 — Day 1" },
-          { date: "2026-12-09", type: "test", label: "Unit 2 — Day 2" },
+          { date: "2026-11-20", type: "lesson", label: "2.7 — Connecting Zeros Across Multiple Representations" }
+        ]
+      },
+      {
+        id: "factoring",
+        name: "Factoring",
+        schedule: [
+          { date: "2026-11-30", type: "lesson", label: "Factoring using the distributive property" },
+          { date: "2026-12-01", type: "homework", label: "Google Form — <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScEoEzrvcqiciyUxmzOL0uMdeZTGh4OGCasqhOpEBIXOXpq5A/viewform?usp=header\" target=\"_blank\" rel=\"noopener\">Click here to open the form</a>" }
         ]
       },
       {
         id: "unit3",
         name: "Unit 3: Exponential and Logarithmic Functions",
         schedule: [
-          { date: "2026-12-10", type: "lesson", label: "3.1 — Exponential Functions" },
-          { date: "2026-12-11", type: "homework", label: "" },
-          { date: "2026-12-14", type: "lesson", label: "3.2 — Graphs of Exponential Functions" },
-          { date: "2026-12-15", type: "homework", label: "" },
           { date: "2027-01-05", type: "lesson", label: "Unit 3 continues (3.3 onward: Compound Interest and \"e\", Logarithmic Functions, Log Properties, Solving Exponential/Log Equations, Modeling, Review, and Test) — to be scheduled closer to that time" }
-        ]
-      },
-      {
-        id: "sem1-finals",
-        name: "Semester 1 Finals",
-        schedule: [
-          { date: "2026-12-16", type: "final", label: "" },
-          { date: "2026-12-17", type: "final", label: "" },
-          { date: "2026-12-18", type: "final", label: "" },
         ]
       }
     ],
