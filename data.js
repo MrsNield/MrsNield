@@ -1533,7 +1533,12 @@ const SITE_DATA = {
         name: "Factoring",
         schedule: [
           { date: "2026-11-30", type: "lesson", label: "Factoring using the distributive property" },
-          { date: "2026-12-01", type: "homework", label: "Google Form — <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScEoEzrvcqiciyUxmzOL0uMdeZTGh4OGCasqhOpEBIXOXpq5A/viewform?usp=header\" target=\"_blank\" rel=\"noopener\">Click here to open the form</a>" }
+          { date: "2026-12-01", type: "lesson", label: "Factoring trinomials when the leading coefficient is 1" },
+          { date: "2026-12-01", type: "homework", label: "Find the homework link on the Canvas calendar" },
+          { date: "2026-12-02", type: "lesson", label: "Factoring trinomials when the leading coefficient is a number (ax² + bx + c)" },
+          { date: "2026-12-02", type: "homework", label: "Find the homework link on the Canvas calendar" },
+          { date: "2026-12-03", type: "lesson", label: "Factoring a difference of squares and perfect square trinomials" },
+          { date: "2026-12-03", type: "homework", label: "Find the homework link on the Canvas calendar" }
         ]
       },
       {
