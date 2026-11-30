@@ -824,6 +824,23 @@ const SITE_DATA = {
       {
         date: "2026-11-19",
         notes: { label: "Handout 4B — Answer Key", file: "files/Honors_Unit4_Handout_4B_Answer_Key.pdf" }
+      },
+      // ---- Unit 4 test A (posted on the review day and the test day) ----
+      {
+        date: "2026-11-30",
+        notes: { label: "Unit 4 Test A", file: "files/Honors_Unit4_Test_A.pdf" }
+      },
+      {
+        date: "2026-11-30",
+        notes: { label: "Unit 4 Test A — Answer Key", file: "files/Honors_Unit4_Test_A_Answer_Key.pdf" }
+      },
+      {
+        date: "2026-12-01",
+        notes: { label: "Unit 4 Test A", file: "files/Honors_Unit4_Test_A.pdf" }
+      },
+      {
+        date: "2026-12-01",
+        notes: { label: "Unit 4 Test A — Answer Key", file: "files/Honors_Unit4_Test_A_Answer_Key.pdf" }
       }
     ],
 
