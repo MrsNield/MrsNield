@@ -811,10 +811,18 @@ function renderCourseCalendar(units, showMissedDayNote) {
     units.forEach(unit => {
       html += `<h3 style="color:var(--navy);">${unit.name}</h3>`;
       html += `<table class="rubric"><thead><tr><th style="width:110px;">Date</th><th>Day</th></tr></thead><tbody>`;
-      unit.schedule.forEach(day => {
+      // Rows that share a date show the date once, in a merged (rowspan) cell.
+      unit.schedule.forEach((day, i) => {
         const typeLabel = CALENDAR_TYPE_LABELS[day.type] || day.type;
+        const isFirstOfDate = i === 0 || unit.schedule[i - 1].date !== day.date;
+        let dateCell = "";
+        if (isFirstOfDate) {
+          let span = 1;
+          while (i + span < unit.schedule.length && unit.schedule[i + span].date === day.date) span++;
+          dateCell = `<td style="white-space:nowrap;"${span > 1 ? ` rowspan="${span}"` : ""}>${formatDateLabel(day.date)}</td>`;
+        }
         html += `<tr>
-          <td style="white-space:nowrap;">${formatDateLabel(day.date)}</td>
+          ${dateCell}
           <td><span class="cal-badge cal-${day.type}">${typeLabel}</span> ${day.label}</td>
         </tr>`;
       });
