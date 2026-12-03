@@ -860,6 +860,167 @@ const SITE_DATA = {
       {
         date: "2027-04-13",
         notes: { label: "Unit 9 Guide — Lessons and Learning Targets", file: "files/Honors_Unit9_Lessons_and_Learning_Targets.pdf" }
+      },
+      // ---- Homework answer keys (Math Medic), posted on each lesson's day ----
+      {
+        date: "2027-01-05",
+        notes: { label: "4.1 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_4.1.pdf" }
+      },
+      {
+        date: "2027-01-06",
+        notes: { label: "4.2 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_4.2.pdf" }
+      },
+      {
+        date: "2027-01-07",
+        notes: { label: "4.3 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_4.3.pdf" }
+      },
+      {
+        date: "2027-01-08",
+        notes: { label: "4.4 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_4.4.pdf" }
+      },
+      {
+        date: "2027-01-11",
+        notes: { label: "4.5 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_4.5.pdf" }
+      },
+      {
+        date: "2027-01-12",
+        notes: { label: "4.6 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_4.6.pdf" }
+      },
+      {
+        date: "2027-01-19",
+        notes: { label: "4.7 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_4.7.pdf" }
+      },
+      {
+        date: "2027-01-20",
+        notes: { label: "4.8 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_4.8.pdf" }
+      },
+      {
+        date: "2027-01-21",
+        notes: { label: "4.9 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_4.9.pdf" }
+      },
+      {
+        date: "2027-01-22",
+        notes: { label: "4.10 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_4.10.pdf" }
+      },
+      {
+        date: "2027-01-25",
+        notes: { label: "4.11 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_4.11.pdf" }
+      },
+      {
+        date: "2027-01-26",
+        notes: { label: "4.12 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_4.12.pdf" }
+      },
+      {
+        date: "2027-01-27",
+        notes: { label: "4.13 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_4.13.pdf" }
+      },
+      {
+        date: "2027-02-04",
+        notes: { label: "5.1 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_5.1.pdf" }
+      },
+      {
+        date: "2027-02-05",
+        notes: { label: "5.2 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_5.2.pdf" }
+      },
+      {
+        date: "2027-02-08",
+        notes: { label: "5.3 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_5.3.pdf" }
+      },
+      {
+        date: "2027-02-09",
+        notes: { label: "5.4 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_5.4.pdf" }
+      },
+      {
+        date: "2027-02-10",
+        notes: { label: "5.5 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_5.5.pdf" }
+      },
+      {
+        date: "2027-02-18",
+        notes: { label: "5.6 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_5.6.pdf" }
+      },
+      {
+        date: "2027-02-19",
+        notes: { label: "5.7 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_5.7.pdf" }
+      },
+      {
+        date: "2027-02-22",
+        notes: { label: "5.8 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_5.8.pdf" }
+      },
+      {
+        date: "2027-02-23",
+        notes: { label: "5.9 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_5.9.pdf" }
+      },
+      {
+        date: "2027-03-01",
+        notes: { label: "5.10 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_5.10.pdf" }
+      },
+      {
+        date: "2027-03-02",
+        notes: { label: "5.11 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_5.11.pdf" }
+      },
+      {
+        date: "2027-03-08",
+        notes: { label: "8.1 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_8.1.pdf" }
+      },
+      {
+        date: "2027-03-09",
+        notes: { label: "8.2 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_8.2.pdf" }
+      },
+      {
+        date: "2027-03-10",
+        notes: { label: "8.3 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_8.3.pdf" }
+      },
+      {
+        date: "2027-03-22",
+        notes: { label: "8.4 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_8.4.pdf" }
+      },
+      {
+        date: "2027-03-29",
+        notes: { label: "8.5 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_8.5.pdf" }
+      },
+      {
+        date: "2027-03-31",
+        notes: { label: "8.6 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_8.6.pdf" }
+      },
+      {
+        date: "2027-04-06",
+        notes: { label: "8.7 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_8.7.pdf" }
+      },
+      {
+        date: "2027-04-14",
+        notes: { label: "9.1 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_9.1.pdf" }
+      },
+      {
+        date: "2027-04-15",
+        notes: { label: "9.2 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_9.2.pdf" }
+      },
+      {
+        date: "2027-04-19",
+        notes: { label: "9.3 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_9.3.pdf" }
+      },
+      {
+        date: "2027-04-23",
+        notes: { label: "9.4 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_9.4.pdf" }
+      },
+      {
+        date: "2027-04-26",
+        notes: { label: "9.5 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_9.5.pdf" }
+      },
+      {
+        date: "2027-04-27",
+        notes: { label: "9.6 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_9.6.pdf" }
+      },
+      {
+        date: "2027-05-03",
+        notes: { label: "9.7 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_9.7.pdf" }
+      },
+      {
+        date: "2027-05-04",
+        notes: { label: "9.8 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_9.8.pdf" }
+      },
+      {
+        date: "2027-05-05",
+        notes: { label: "9.9 Homework — Answer Key", file: "files/Honors_Homework_Answer_Key_9.9.pdf" }
       }
     ],
 
