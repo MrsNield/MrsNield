@@ -1060,7 +1060,7 @@ function renderApCalcUnitVideos(unitVideos) {
 // students open with the class password). Links only, nothing hosted here.
 // The one shared list lives in SITE_DATA.precalc.lessonVideos.
 function mathMedicLessonUrl(unit, day) {
-  return `https://portal.mathmedic.com/lesson-plans/course/Precalculus/unit/${unit}/day/${day}`;
+  return `https://portal.mathmedic.com/lesson-plans/course/Precalculus/unit/${unit}/day/${day}/video`;
 }
 
 // Finds the Math Medic lesson a calendar label points to (the label has to
