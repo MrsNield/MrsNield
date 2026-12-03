@@ -842,6 +842,24 @@ const SITE_DATA = {
       {
         date: "2026-12-01",
         notes: { label: "Unit 4 Test A — Answer Key", file: "files/Honors_Unit4_Test_A_Answer_Key.pdf" }
+      },
+
+      // ---- Spring unit guides (Math Medic "Lessons and Learning Targets"), posted on each unit's first day ----
+      {
+        date: "2027-01-05",
+        notes: { label: "Unit 4 Guide — Lessons and Learning Targets", file: "files/Honors_Unit4_Lessons_and_Learning_Targets.pdf" }
+      },
+      {
+        date: "2027-02-04",
+        notes: { label: "Unit 5 Guide — Lessons and Learning Targets", file: "files/Honors_Unit5_Lessons_and_Learning_Targets.pdf" }
+      },
+      {
+        date: "2027-03-08",
+        notes: { label: "Unit 8 Guide — Lessons and Learning Targets", file: "files/Honors_Unit8_Lessons_and_Learning_Targets.pdf" }
+      },
+      {
+        date: "2027-04-13",
+        notes: { label: "Unit 9 Guide — Lessons and Learning Targets", file: "files/Honors_Unit9_Lessons_and_Learning_Targets.pdf" }
       }
     ],
 
