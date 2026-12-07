@@ -206,21 +206,21 @@ const SITE_DATA = {
         objectives: [
           {
             id: "5-1", target: "Convert between logarithm bases and prove simple laws of logarithms", teks: "P.5.G",
-            status: "not-started", dates: "",
+            status: "covered", dates: "Dec 2",
             basic: "Understand the definition of logarithms and evaluate basic expressions.",
             intermediate: "Apply the change of base formula and use the laws of logarithms for simplification.",
             advanced: "Prove logarithmic identities and apply the log laws to solve more abstract problems."
           },
           {
             id: "5-2", target: "Use the laws of logarithms to simplify, approximate, and solve", teks: "P.5.G, P.5.H",
-            status: "not-started", dates: "",
+            status: "covered", dates: "Dec 2–3",
             basic: "Understand the definition of logarithms and evaluate basic logarithmic expressions.",
             intermediate: "Apply the laws of logarithms to simplify expressions and solve equations with a single logarithmic term.",
             advanced: "Solve more complex logarithmic equations, including those that require combining and condensing logarithms and using exponential form."
           },
           {
             id: "5-3", target: "Graph and solve real-world problems modeled by exponential and logarithmic functions", teks: "P.2.N, P.5.H, P.5.I",
-            status: "not-started", dates: "",
+            status: "covered", dates: "Dec 3",
             basic: "Recognize, evaluate, and identify characteristics of exponential and logarithmic functions from equations and graphs.",
             intermediate: "Graph and solve basic and applied exponential and logarithmic equations, and identify and interpret real-world contexts.",
             advanced: "Analyze and interpret complex real-world exponential and logarithmic models, paying attention to reasonableness and context."
@@ -330,7 +330,7 @@ const SITE_DATA = {
       { id: "cal-unit5", name: "Unit 5: Exponential and Logarithmic Functions", schedule: [
         { date: "2026-12-02", type: "lesson", label: "5-1 — Logarithms as inverses of exponentials, converting between forms, change of base" },
         { date: "2026-12-03", type: "lesson", label: "5-2 — Laws of logarithms: expanding and condensing" },
-        { date: "2026-12-07", type: "lesson", label: "5-2, 5-3 — Solving logarithmic and exponential equations, growth and decay applications" },
+        { date: "2026-12-07", type: "review", label: "Review — logarithms (all of Unit 5 was covered Dec 2–3)" },
         { date: "2026-12-08", type: "review", label: "Unit 5 review" },
         { date: "2026-12-09", type: "test", label: "Unit 5 test" }
       ]},
@@ -536,7 +536,12 @@ const SITE_DATA = {
       { date: "2026-11-18", objective: "4-3" },
       { date: "2026-11-19", objective: "4-3" },
       { date: "2026-11-19", objective: "4-4" },
-      { date: "2026-11-19", objective: "4-5" }
+      { date: "2026-11-19", objective: "4-5" },
+      { date: "2026-12-02", objective: "5-1" },
+      { date: "2026-12-02", objective: "5-2" },
+      { date: "2026-12-03", objective: "5-2" },
+      { date: "2026-12-03", objective: "5-3" },
+      { date: "2026-12-07", objective: "Review: logarithms" }
     ],
 
     // ---- Board work photos. Add entries in any order — the site groups them
