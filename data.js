@@ -1723,7 +1723,13 @@ const SITE_DATA = {
           { date: "2026-12-02", type: "lesson", label: "Factoring trinomials when the leading coefficient is a number (ax² + bx + c)" },
           { date: "2026-12-02", type: "homework", label: "Find the homework link on the Canvas calendar" },
           { date: "2026-12-03", type: "lesson", label: "Factoring a difference of squares and perfect square trinomials" },
-          { date: "2026-12-03", type: "homework", label: "Find the homework link on the Canvas calendar" }
+          { date: "2026-12-03", type: "homework", label: "Find the homework link on the Canvas calendar" },
+          { date: "2026-12-07", type: "review", label: "Factoring review" },
+          { date: "2026-12-07", type: "homework", label: "Assignment completed on campus" },
+          { date: "2026-12-08", type: "lesson", label: "Factoring a sum and difference of cubes" },
+          { date: "2026-12-09", type: "review", label: "Factoring review" },
+          { date: "2026-12-10", type: "test", label: "Factoring test" },
+          { date: "2026-12-11", type: "review", label: "TSI review" }
         ]
       },
       {
