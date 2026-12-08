@@ -356,6 +356,9 @@ function renderHonorsCalMonthGrid(planned, today) {
       const typeLabel = CALENDAR_TYPE_LABELS[plan.type] || plan.type;
       inner += `<span class="cal-badge cal-${plan.type}">${typeLabel}</span>`;
       if (plan.label) inner += `<div class="cal-day-label">${plan.label}</div>`;
+      // Lesson days with a Math Medic video get a link right in the calendar square.
+      const vid = plan.type === "lesson" ? findMathMedicLessonForLabel(plan.label, SITE_DATA.honors.lessonVideoUnits || []) : null;
+      if (vid) inner += `<div class="cal-day-label" style="margin-top:3px;"><a href="${vid.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="font-weight:700;">▶ Video</a></div>`;
     }
 
     html += `<div class="${classes.join(" ")}" data-cal-date="${dateStr}">${inner}</div>`;
