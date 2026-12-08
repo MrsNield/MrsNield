@@ -835,6 +835,10 @@ const SITE_DATA = {
         date: "2026-12-16",
         notes: { label: "Semester 1 Review — All Units (4 pages)", file: "files/Honors_Semester1_Review.pdf" }
       },
+      {
+        date: "2026-12-16",
+        notes: { label: "Semester 1 Review — Answer Key", file: "files/Honors_Semester1_Review_Answer_Key.pdf" }
+      },
       // ---- Unit 4 (Rational Functions) handouts and answer keys ----
       {
         date: "2026-11-18",
