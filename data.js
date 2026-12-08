@@ -331,13 +331,13 @@ const SITE_DATA = {
         { date: "2026-12-02", type: "lesson", label: "5-1 — Logarithms as inverses of exponentials, converting between forms, change of base" },
         { date: "2026-12-03", type: "lesson", label: "5-2 — Laws of logarithms: expanding and condensing" },
         { date: "2026-12-07", type: "review", label: "Review — logarithms (all of Unit 5 was covered Dec 2–3)" },
-        { date: "2026-12-08", type: "review", label: "Unit 5 review" },
-        { date: "2026-12-09", type: "test", label: "Unit 5 test" }
+        { date: "2026-12-08", type: "review", label: "Unit 5 review" }
       ]},
       { id: "cal-unit6", name: "Unit 6: Sequences, Series, and Binomial Expansion", schedule: [
-        { date: "2026-12-10", type: "lesson", label: "6-1, 6-2 — Recursive formulas, arithmetic sequences and sums" },
-        { date: "2026-12-11", type: "lesson", label: "6-3 — Geometric sequences and sums, including infinite sums" },
-        { date: "2026-12-14", type: "lesson", label: "6-4, 6-5 — Sigma notation and the Binomial Theorem, with a short review at the end of class" },
+        { date: "2026-12-09", type: "lesson", label: "7.1 — Using Sequences and Series to Describe Patterns (6-1: recursive formulas)" },
+        { date: "2026-12-10", type: "lesson", label: "7.2 — Arithmetic Sequences and Series (6-2)" },
+        { date: "2026-12-11", type: "lesson", label: "7.3 — Geometric Sequences and Finite Series (6-3)" },
+        { date: "2026-12-14", type: "lesson", label: "7.4 — Infinite Geometric Sequences and Series (6-3: infinite sums)" },
         { date: "2026-12-15", type: "test", label: "Unit 6 test" }
       ]},
       { id: "cal-sem1-finals", name: "Semester 1 Review and Finals", schedule: [
@@ -608,7 +608,7 @@ const SITE_DATA = {
     // below, so there is only one list to maintain. Add a unit number here to show
     // it on the Honors tab, or remove one to hide it. Calendar days whose plan
     // starts with a lesson number (like "4.1") get a video link too. ----
-    lessonVideoUnits: [4, 5, 8, 9],
+    lessonVideoUnits: [4, 5, 7, 8, 9],
 
     // ---- Downloadable notes/DeltaMath attached to a specific day (separate
     // from the per-objective Practice & Videos tab, for when a whole day's
