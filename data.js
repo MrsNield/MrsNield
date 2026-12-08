@@ -1733,6 +1733,17 @@ const SITE_DATA = {
         ]
       },
       {
+        id: "semester1-wrapup",
+        name: "End of Semester 1",
+        schedule: [
+          { date: "2026-12-14", type: "test", label: "Practice TSI test" },
+          { date: "2026-12-15", type: "review", label: "Review" },
+          { date: "2026-12-16", type: "lesson", label: "Roller coasters" },
+          { date: "2026-12-17", type: "final", label: "Semester 1 final exam" },
+          { date: "2026-12-18", type: "final", label: "Semester 1 final exam" }
+        ]
+      },
+      {
         id: "unit3",
         name: "Unit 3: Exponential and Logarithmic Functions",
         schedule: [
