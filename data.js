@@ -341,7 +341,7 @@ const SITE_DATA = {
         { date: "2026-12-15", type: "test", label: "Unit 6 test" }
       ]},
       { id: "cal-sem1-finals", name: "Semester 1 Review and Finals", schedule: [
-        { date: "2026-12-16", type: "review", label: "Semester 1 review (all units)" },
+        { date: "2026-12-16", type: "review", label: "Semester 1 review (all units) and roller coasters" },
         { date: "2026-12-17", type: "final", label: "Semester 1 final exam" },
         { date: "2026-12-18", type: "final", label: "Semester 1 final exam" }
       ]},
@@ -811,6 +811,25 @@ const SITE_DATA = {
         notes: { label: "Worksheet — 3-4 The Fundamental Theorem of Algebra", file: "files/Honors_Unit3_3-4_Fundamental_Theorem_of_Algebra_Worksheet.pdf" },
         deltamath: [{ label: "3-4 Fundamental Theorem of Algebra", url: "https://www.deltamath.com/app/assignment/34418517" }],
         instructions: "Absent? Print the worksheet and complete it. The Practice & Videos tab (objective 3-4) has videos, vocabulary, and practice problems with answers."
+      },
+      // ---- Semester 1 midterm review (posted on both Dec 15 and Dec 16) ----
+      {
+        date: "2026-12-15",
+        notes: { label: "Midterm Review — Practice Pages", file: "files/Honors_Midterm_Review.pdf" },
+        instructions: "Print the review and work through all three pages (absolute value, quadratic, and rational function). Then check your work with the answer sheet below."
+      },
+      {
+        date: "2026-12-15",
+        notes: { label: "Midterm Review — Answer Sheet", file: "files/Honors_Midterm_Review_Answers.pdf" }
+      },
+      {
+        date: "2026-12-16",
+        notes: { label: "Midterm Review — Practice Pages", file: "files/Honors_Midterm_Review.pdf" },
+        instructions: "Print the review and work through all three pages (absolute value, quadratic, and rational function). Then check your work with the answer sheet below."
+      },
+      {
+        date: "2026-12-16",
+        notes: { label: "Midterm Review — Answer Sheet", file: "files/Honors_Midterm_Review_Answers.pdf" }
       },
       // ---- Unit 4 (Rational Functions) handouts and answer keys ----
       {
