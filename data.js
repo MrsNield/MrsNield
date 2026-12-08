@@ -342,7 +342,7 @@ const SITE_DATA = {
       ]},
       { id: "cal-sem1-finals", name: "Semester 1 Review and Finals", schedule: [
         { date: "2026-12-16", type: "review", label: "Semester 1 review (all units) and roller coasters" },
-        { date: "2026-12-17", type: "final", label: "Semester 1 final exam" },
+        { date: "2026-12-17", type: "lesson", label: "Roller coasters" },
         { date: "2026-12-18", type: "final", label: "Semester 1 final exam" }
       ]},
       { id: "cal-mm4", name: "Trigonometric Functions (Math Medic Unit 4)", schedule: [
