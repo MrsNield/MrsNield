@@ -335,10 +335,10 @@ const SITE_DATA = {
       ]},
       { id: "cal-unit6", name: "Unit 6: Sequences, Series, and Binomial Expansion", schedule: [
         { date: "2026-12-09", type: "lesson", label: "7.1 — Using Sequences and Series to Describe Patterns (6-1: recursive formulas)" },
-        { date: "2026-12-10", type: "lesson", label: "7.2 — Arithmetic Sequences and Series (6-2)" },
-        { date: "2026-12-11", type: "lesson", label: "7.3 — Geometric Sequences and Finite Series (6-3)" },
-        { date: "2026-12-14", type: "lesson", label: "7.4 — Infinite Geometric Sequences and Series (6-3: infinite sums)" },
-        { date: "2026-12-15", type: "test", label: "Unit 6 test" }
+        { date: "2026-12-10", type: "lesson", label: "7.1 — Using Sequences and Series to Describe Patterns (6-1, continued)" },
+        { date: "2026-12-11", type: "lesson", label: "7.2 — Arithmetic Sequences and Series (6-2)" },
+        { date: "2026-12-14", type: "lesson", label: "7.3 — Geometric Sequences and Finite Series (6-3)" },
+        { date: "2026-12-15", type: "lesson", label: "7.4 — Infinite Geometric Sequences and Series (6-3: infinite sums)" }
       ]},
       { id: "cal-sem1-finals", name: "Semester 1 Review and Finals", schedule: [
         { date: "2026-12-16", type: "review", label: "Semester 1 review (all units) and roller coasters" },
